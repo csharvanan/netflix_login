@@ -4,7 +4,14 @@ body{
 }
 .home{
     text-align: center;
+    font: 25px Arial, Helvetica, sans-serif;
+    line-height: 55px;
+    display: block;
     margin-top: 100px;
+    color: white;
+}
+.home a{
+    color: white;
 }
 .container{
     width: 340px;
